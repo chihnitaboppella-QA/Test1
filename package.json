@@ -1,0 +1,22 @@
+{
+  "name": "brainstorm-mode-automation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "cucumber-js src/features/projectCreation.feature src/features/bypass.feature --require-module ts-node/register --require src/hooks.ts --require src/utils/loadCookiesFromEnv.ts --require src/utils/pageFixture.ts --require src/steps/bypass.steps.ts --require src/steps/ProjectCreation.step.ts --format progress"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@playwright/test": "^1.55.1",
+    "dotenv": "^17.2.3"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.7.0",
+    "@types/node": "^24.6.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
